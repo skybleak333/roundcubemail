@@ -26,6 +26,7 @@ This file includes only changes we consider noteworthy for users, admins and plu
 - Fix bug where select option labels were HTML-escaped twice in Filters UI (#10484)
 - Fix escaping of lines that start with "From " in mbox files created by the zipdownload plugin (#10151)
 - Fix PHP 8.6 warnings and deprecations in sessions and tests (#10362)
+- Fix recipients with a backslash in the name (#10496)
 
 ## Release 1.7.7
 
